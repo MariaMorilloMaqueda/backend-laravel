@@ -1,0 +1,70 @@
+body {
+    font-family: 'San Francisco', 'Segoe UI', 'Open Sans', sans-serif;
+    margin: 0 auto;
+    max-width: 300mm;
+    padding: 0 1em;
+  }
+
+h1, nav, nav {
+    text-align: center;
+}
+  
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    align-items: center;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px black solid;
+    border-collapse: collapse;
+}
+
+td, th {
+    text-align: center;
+    border: 1px black solid;
+    padding: 7px;
+}
+
+td {
+    background-color: #D1CCFA;
+}
+
+th {
+    background-color: #A3E4DB;
+}
+
+button {
+    padding: 2%;
+    font-weight: bold;
+    background-color: white;
+    border: 1px black solid;
+    cursor: pointer;
+}
+
+.formulario {
+    width: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 3px;
+}
+
+input[type="submit"] {
+    background: #D1CCFA;
+    color: bla;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
